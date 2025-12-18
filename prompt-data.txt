@@ -1,0 +1,25 @@
+
+  *** DESIGN BRIEF FOR AI REDESIGN ***
+  
+  1. BRAND IDENTITY
+  - Website Name: Herenkapper Bruins Ugchelen
+  - Tagline/Description: "Whatsapp voor uw afspraak 06-21150979"
+  - Current Fonts: Header [Questrial, "sans-serif"], Body [sans-serif]
+  - Key Colors: Background [rgb(255, 255, 255)], Text [rgb(0, 0, 0)]
+  
+  2. STRUCTURE & NAVIGATION
+  - Main Navigation: Home | Diensten | Team | Galerij | Contact
+  - Primary Headline (H1): "Herenkapper Bruins Ugchelen"
+  - Key Sections (H2): Openingstijden/Contact
+  
+  3. CONTENT & ACTIONS (Must Keep!)
+  - Primary Calls-to-Action (Buttons): Meer informatie, Meer informatie
+  - Social Media to include: facebook.com, instagram.com
+  
+  4. VISUAL CONTEXT
+  - Imagery Style (based on alt tags): The site currently uses images depicting: ""
+  
+  *** INSTRUCTION ***
+  Redesign this page. Keep the Navigation and H1 exactly as listed above.
+  Modernize the "Key Sections". Make the "Primary Calls-to-Action" buttons look like premium pills/rounded buttons.
+  

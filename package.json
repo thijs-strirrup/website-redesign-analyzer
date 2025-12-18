@@ -1,0 +1,24 @@
+{
+  "name": "website-redesign-analyzer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "analyze.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thijs-strirrup/website-redesign-analyzer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/thijs-strirrup/website-redesign-analyzer/issues"
+  },
+  "homepage": "https://github.com/thijs-strirrup/website-redesign-analyzer#readme",
+  "dependencies": {
+    "playwright": "^1.57.0"
+  }
+}
